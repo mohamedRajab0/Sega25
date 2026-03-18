@@ -1,0 +1,9 @@
+- [x] Improve AI move selection in lib/services/ai_service.dart: Implement a heuristic evaluation function to prefer moves that control the center, avoid edges, and maximize captures. Add depth-limited minimax for better decision-making.
+- [x] Update _makeAITurn in lib/providers/game_provider.dart to use the improved AI logic and handle any new features.
+- [x] Enhance UI/UX in lib/widgets/board.dart: Improve color schemes for better contrast, add smooth animations for piece movements and captures.
+- [x] Update lib/widgets/piece.dart: Add glowing effects, better animations, and visual feedback for selected pieces.
+- [x] Add sound effects: Integrate audio assets for move sounds, captures, and game events in lib/screens/game_screen.dart or a new service.
+- [x] Improve game feedback: Add better log messages, animations for turn changes, and visual indicators for game phases.
+- [x] Test AI improvements: Play multiple games against AI on different difficulties to verify smarter play.
+- [x] Test UI/UX changes: Ensure animations are smooth, colors are accessible, and sounds enhance gameplay without being annoying.
+- [x] Final verification: Run the app, check for bugs, and ensure all features work correctly.

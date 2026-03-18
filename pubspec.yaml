@@ -1,0 +1,36 @@
+name: sega25_game
+description: Sega 25 - Strategy board game (local/AI/online).
+publish_to: "none"
+version: 1.0.1+2
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  provider: ^6.1.2
+  firebase_core: ^3.15.2
+  cloud_firestore: ^5.5.0
+  firebase_auth: ^5.3.3
+  firebase_storage: ^12.3.8
+  google_fonts: ^6.2.1
+  audioplayers: ^6.0.0
+  shared_preferences: ^2.1.1
+  image_picker: ^0.8.7+5
+  flutter_secure_storage: ^8.0.0
+  crypto: ^3.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+    - assets/sounds/
