@@ -5,6 +5,7 @@
 A polished 5×5 strategy board game: **place → move → capture** by sandwiching. Built with Flutter for Android / iOS / Web / Desktop, with **local 2P**, **vs AI (4 levels)**, and **online multiplayer** via Firestore. Includes cloud accounts, friends, leaderboards (ELO), achievements, and full match history.
 
 <p>
+  <a href="https://play.google.com/store/apps/details?id=com.mohamedrajab.sega25"><img alt="Get it on Google Play" src="https://img.shields.io/badge/Google%20Play-com.mohamedrajab.sega25-41454A?logo=googleplay&logoColor=white"></a>
   <img alt="Flutter" src="https://img.shields.io/badge/Flutter-3.4+-02569B?logo=flutter&logoColor=white">
   <img alt="Dart" src="https://img.shields.io/badge/Dart-%5E3.4-0175C2?logo=dart&logoColor=white">
   <img alt="Firebase" src="https://img.shields.io/badge/Firebase-Auth%20%7C%20Firestore%20%7C%20Storage-FFCA28?logo=firebase&logoColor=black">

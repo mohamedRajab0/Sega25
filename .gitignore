@@ -33,9 +33,10 @@ migrate_working_dir/
 .pub/
 /build/
 
-# Firebase — google-services.json contains client config; keep an example,
-# ignore real file if you rotate keys. firebase_options.dart is safe to commit (client SDK keys).
-# android/app/google-services.json
+# Firebase — google-services.json is safe to commit (client SDK keys), but keep keystore private
+android/key.properties
+android/app/upload-keystore.jks
+android/app/debug.keystore
 *.jks
 *.keystore
 

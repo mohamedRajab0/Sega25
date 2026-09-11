@@ -1,4 +1,4 @@
-package com.example.sega25
+package com.mohamedrajab.sega25
 
 import io.flutter.embedding.android.FlutterActivity
 
