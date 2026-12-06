@@ -1,13 +1,13 @@
 {
   "project_info": {
-    "project_number": "379437315104",
-    "project_id": "sega-25",
-    "storage_bucket": "sega-25.firebasestorage.app"
+    "project_number": "1093993735279",
+    "project_id": "sega25-new",
+    "storage_bucket": "sega25-new.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:379437315104:android:b5a3f9751869b93c80f845",
+        "mobilesdk_app_id": "1:1093993735279:android:e78e80254f705113b6199a",
         "android_client_info": {
           "package_name": "com.example.sega25"
         }
@@ -15,7 +15,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyC54HmWkbPL1mwXSdL6gVwcirrFZ2v11z8"
+          "current_key": "AIzaSyCb3oZGM8Z7fT3PsR4wlJWwUfYd-luPz2M"
         }
       ],
       "services": {
@@ -26,15 +26,15 @@
     },
     {
       "client_info": {
-        "mobilesdk_app_id": "1:379437315104:android:f3c00d8536c80b1880f845",
+        "mobilesdk_app_id": "1:1093993735279:android:863d0929d7a09ae8b6199a",
         "android_client_info": {
-          "package_name": "sega_25.s"
+          "package_name": "com.mohamedrajab.sega25"
         }
       },
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyC54HmWkbPL1mwXSdL6gVwcirrFZ2v11z8"
+          "current_key": "AIzaSyCb3oZGM8Z7fT3PsR4wlJWwUfYd-luPz2M"
         }
       ],
       "services": {

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#121014" android:pathData="M0,0h108v108h-108z"/>
+    <!-- 5x5 grid -->
+    <path android:strokeColor="#D4AF37" android:strokeWidth="0.7" android:pathData="M27,27 H81 M27,40 H81 M27,54 H81 M27,68 H81 M27,81 H81 M27,27 V81 M40,27 V81 M54,27 V81 M68,27 V81 M81,27 V81"/>
+    <!-- red piece -->
+    <path android:fillColor="#A81E2C" android:strokeColor="#FFFFFF" android:strokeWidth="0.6"
+          android:pathData="M40,40 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0"/>
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.75" android:pathData="M36,37 a3,1.5 0 1,0 6,0 a3,1.5 0 1,0 -6,0"/>
+    <!-- gold piece -->
+    <path android:fillColor="#D4AF37" android:strokeColor="#FFFFFF" android:strokeWidth="0.6"
+          android:pathData="M68,68 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0"/>
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.75" android:pathData="M64,65 a3,1.5 0 1,0 6,0 a3,1.5 0 1,0 -6,0"/>
+    <!-- center ring highlight -->
+    <path android:strokeColor="#D4AF37" android:strokeWidth="1.1" android:fillColor="#00000000"
+          android:pathData="M54,47 a7.5,7.5 0 1,0 0,15 a7.5,7.5 0 1,0 0,-15"/>
+</vector>

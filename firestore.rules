@@ -1,0 +1,35 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Online rooms and in-match chat are intentionally public because guests
+    // can join without signing in. Room IDs are random and unguessable.
+    match /rooms/{roomId} {
+      allow read, write: if true;
+    }
+
+    // Cloud profiles, friends, achievements, and match history require auth.
+    match /users/{userId} {
+      allow read: if true;
+      allow create: if request.auth != null && request.auth.uid == userId;
+      allow update, delete: if request.auth != null && request.auth.uid == userId;
+
+      match /{document=**} {
+        allow read: if request.auth != null;
+        allow write: if request.auth != null && request.auth.uid == userId;
+      }
+    }
+
+    match /matches/{matchId} {
+      allow read: if true;
+      allow create: if request.auth != null;
+    }
+
+    // Anonymous product analytics (invite funnel, game completion).
+    // No personal data is stored here. Clients only append; reading is done
+    // from the Firebase console with admin access.
+    match /events/{eventId} {
+      allow create: if true;
+      allow read, update, delete: if false;
+    }
+  }
+}

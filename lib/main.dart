@@ -1,16 +1,17 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:provider/provider.dart';
-import 'package:google_fonts/google_fonts.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'firebase_options.dart';
-import 'screens/main_menu.dart';
 import 'screens/start_screen.dart';
 import 'providers/game_provider.dart';
 import 'providers/account_provider.dart';
 import 'providers/locale_provider.dart';
 import 'services/online_service.dart';
+import 'services/invite_service.dart';
+import 'services/growth_analytics.dart';
 import 'l10n/app_localizations.dart';
+import 'theme/design_tokens.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -23,6 +24,14 @@ Future<void> main() async {
     debugPrint('Firebase initialization error: $e');
     debugPrint('$st');
   }
+  final inviteCode = InviteService.captureFromLaunchUrl();
+  GrowthAnalytics.instance.log(
+    'app_open',
+    data: inviteCode == null ? null : {'invite': inviteCode},
+  );
+  if (inviteCode != null) {
+    GrowthAnalytics.instance.log('invite_opened', data: {'code': inviteCode});
+  }
   runApp(const Sega25App());
 }
 
@@ -31,32 +40,7 @@ class Sega25App extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    const colorPrimary = Color(0xFFFFC857);
-    final ThemeData gameTheme = ThemeData(
-      brightness: Brightness.dark,
-      scaffoldBackgroundColor: const Color(0xFF0F1724),
-      primaryColor: colorPrimary,
-      colorScheme: ColorScheme.fromSeed(
-        seedColor: colorPrimary,
-        primary: colorPrimary,
-        secondary: const Color(0xFF2DD4BF),
-        background: const Color(0xFF0F1724),
-        surface: const Color(0xFF111827),
-        onPrimary: Colors.black,
-        onSecondary: Colors.white,
-        brightness: Brightness.dark,
-      ),
-      textTheme: GoogleFonts.interTextTheme().apply(
-        bodyColor: const Color(0xFFE6E7EA),
-        displayColor: const Color(0xFFE6E7EA),
-      ),
-      appBarTheme: const AppBarTheme(
-        backgroundColor: Color(0xFF0B1220),
-        centerTitle: true,
-        elevation: 2,
-      ),
-      cardColor: const Color(0xFF0E1620),
-    );
+    final ThemeData gameTheme = SegaTokens.theme();
 
     return MultiProvider(
       providers: [

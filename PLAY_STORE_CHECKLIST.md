@@ -4,7 +4,7 @@
 **Version:** `1.0.0+1` in `pubspec.yaml` (versionCode 1, versionName 1.0.0)
 
 ## 0) One-time Firebase
-1. Firebase Console → sega-25 → Project Settings → Add app → Android → `com.mohamedrajab.sega25`
+1. Firebase Console → sega25-new → Project Settings → Add app → Android → `com.mohamedrajab.sega25`
 2. Download new `google-services.json` → replace `android/app/google-services.json`
 3. Re-run `flutterfire configure` if needed (regenerates `lib/firebase_options.dart` with new android appId) — or keep current web/ios entries and add the new android entry manually.
 4. Keep old `com.example.sega25` client in google-services.json until you migrate testers, then remove it.

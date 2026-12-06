@@ -1,12 +1,15 @@
 {
-    "name": "sega25",
-    "short_name": "sega25",
+    "name": "سيجا 25 — Sega 25",
+    "short_name": "سيجا 25",
     "start_url": ".",
+    "scope": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
-    "orientation": "portrait-primary",
+    "background_color": "#0D0A13",
+    "theme_color": "#E3B04B",
+    "description": "سيجا 25 — لعبة استراتيجية 5×5 من قلب الصعيد: وزّع، حرّك، واكل بالحصر. العب أونلاين واتكلم مع خصمك.",
+    "lang": "ar",
+    "dir": "rtl",
+    "orientation": "any",
     "prefer_related_applications": false,
     "icons": [
         {

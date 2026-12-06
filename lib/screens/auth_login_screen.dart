@@ -72,8 +72,7 @@ class _AuthLoginScreenState extends State<AuthLoginScreen> {
         );
         Navigator.pop(context);
       } else {
-        final message =
-            provider.lastAuthError ??
+        final message = provider.lastAuthError ??
             'Login failed. Please check your credentials and try again.';
         ScaffoldMessenger.of(context).showSnackBar(
           SnackBar(
@@ -281,8 +280,8 @@ class _AuthLoginScreenState extends State<AuthLoginScreen> {
                                   onChanged: _isLoading
                                       ? null
                                       : (value) => setState(
-                                          () => _rememberMe = value ?? false,
-                                        ),
+                                            () => _rememberMe = value ?? false,
+                                          ),
                                   activeColor: const Color(0xFFFFC857),
                                 ),
                                 Text(
@@ -314,9 +313,8 @@ class _AuthLoginScreenState extends State<AuthLoginScreen> {
 
                         // Sign In Button
                         ElevatedButton(
-                          onPressed: _isLoading
-                              ? null
-                              : () => _handleLogin(l10n),
+                          onPressed:
+                              _isLoading ? null : () => _handleLogin(l10n),
                           style: ElevatedButton.styleFrom(
                             backgroundColor: const Color(0xFFFFC857),
                             foregroundColor: Colors.black,
@@ -337,8 +335,8 @@ class _AuthLoginScreenState extends State<AuthLoginScreen> {
                                     strokeWidth: 2,
                                     valueColor:
                                         const AlwaysStoppedAnimation<Color>(
-                                          Colors.black,
-                                        ),
+                                      Colors.black,
+                                    ),
                                   ),
                                 )
                               : Text(

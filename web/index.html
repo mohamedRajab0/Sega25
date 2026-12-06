@@ -1,23 +1,234 @@
 <!DOCTYPE html>
-<html>
+<!-- Flutter mirrors RTL itself. Leaving dir="rtl" here double-mirrors the
+     semantics tree and pushes accessibility targets off-screen. -->
+<html lang="ar">
   <head>
     <meta charset="UTF-8" />
-    <meta name="description" content="Sega 25 Game" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sega 25</title>
+    <meta
+      name="description"
+      content="سيجا 25 — لعبة استراتيجية 5×5 من قلب الصعيد: وزّع، حرّك، واكل بالحصر. العب أونلاين واتكلم مع خصمك."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="سيجا 25" />
+    <meta property="og:title" content="سيجة 25 — لعبة الصعيد الأصلية" />
+    <meta
+      property="og:description"
+      content="العب سيجة الصعيد أونلاين مجانًا مع أصحابك. افتح لينك الغرفة وهتلاقي نفسك جوه الماتش من غير تسجيل."
+    />
+    <meta property="og:url" content="https://sega25-new.web.app/" />
+    <meta
+      property="og:image"
+      content="https://sega25-new.web.app/icons/Icon-512.png"
+    />
+    <meta property="og:image:width" content="512" />
+    <meta property="og:image:height" content="512" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="سيجة 25 — لعبة الصعيد الأصلية" />
+    <meta
+      name="twitter:description"
+      content="العب سيجة الصعيد أونلاين مجانًا مع أصحابك من غير تسجيل."
+    />
+    <meta
+      name="twitter:image"
+      content="https://sega25-new.web.app/icons/Icon-512.png"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0D0A13" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="سيجا 25" />
+    <title>سيجا 25 — Sega 25</title>
     <base href="/" />
-    <link rel="manifest" href="manifest.json">
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="apple-touch-icon" href="icons/Icon-192.png" />
+    <script>
+      // Keep the browser's PWA install prompt for the in-game install button
+      // instead of showing it at a random moment.
+      (function () {
+        window.segaDeferredInstallPrompt = null;
+        window.segaCanInstall = false;
+        window.addEventListener('beforeinstallprompt', function (event) {
+          event.preventDefault();
+          window.segaDeferredInstallPrompt = event;
+          window.segaCanInstall = true;
+        });
+        window.addEventListener('appinstalled', function () {
+          window.segaDeferredInstallPrompt = null;
+          window.segaCanInstall = false;
+        });
+        window.segaInstallApp = function () {
+          var prompt = window.segaDeferredInstallPrompt;
+          if (!prompt) return Promise.resolve('unavailable');
+          window.segaDeferredInstallPrompt = null;
+          window.segaCanInstall = false;
+          prompt.prompt();
+          return prompt.userChoice
+            .then(function (choice) {
+              return choice && choice.outcome ? choice.outcome : 'unknown';
+            })
+            .catch(function () {
+              return 'error';
+            });
+        };
+        window.segaIsStandalone = function () {
+          try {
+            return (
+              window.matchMedia('(display-mode: standalone)').matches ||
+              window.navigator.standalone === true
+            );
+          } catch (e) {
+            return false;
+          }
+        };
+      })();
+    </script>
+    <style>
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        background: #0d0a13;
+        overscroll-behavior: none;
+        color-scheme: dark;
+      }
+
+      #sega-splash {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 14px;
+        background:
+          radial-gradient(circle at 78% 12%, rgba(227, 176, 75, 0.16), transparent 42%),
+          radial-gradient(circle at 50% 50%, #1a1124 0%, #0d0a13 62%, #07050c 100%);
+        font-family: "Cairo", "Segoe UI", Tahoma, sans-serif;
+        transition: opacity 420ms ease;
+      }
+
+      #sega-splash.is-hidden {
+        opacity: 0;
+        pointer-events: none;
+      }
+
+      #sega-splash img {
+        width: 148px;
+        height: 148px;
+        filter: drop-shadow(0 10px 26px rgba(227, 176, 75, 0.28));
+        animation: sega-breathe 2.6s ease-in-out infinite;
+      }
+
+      #sega-splash h1 {
+        margin: 0;
+        font-size: 30px;
+        font-weight: 800;
+        letter-spacing: 0.5px;
+        color: #f5d98a;
+        text-shadow: 0 2px 18px rgba(227, 176, 75, 0.28);
+      }
+
+      #sega-splash p {
+        margin: 0;
+        font-size: 12.5px;
+        color: #c4b5a2;
+        letter-spacing: 0.4px;
+      }
+
+      #sega-splash .sega-bar {
+        width: 132px;
+        height: 3px;
+        margin-top: 6px;
+        border-radius: 3px;
+        background: rgba(227, 176, 75, 0.18);
+        overflow: hidden;
+      }
+
+      #sega-splash .sega-bar span {
+        display: block;
+        width: 42%;
+        height: 100%;
+        border-radius: 3px;
+        background: linear-gradient(90deg, #a97b25, #f5d98a, #a97b25);
+        animation: sega-slide 1.35s ease-in-out infinite;
+      }
+
+      @keyframes sega-breathe {
+        0%, 100% { transform: scale(1); }
+        50% { transform: scale(1.045); }
+      }
+
+      @keyframes sega-slide {
+        0% { transform: translateX(140%); }
+        100% { transform: translateX(-140%); }
+      }
+    </style>
   </head>
   <body>
-    <script src="flutter.js" defer></script>
+    <div id="sega-splash" aria-label="سيجا 25">
+      <img src="icons/Icon-512.png" alt="" />
+      <h1>سيجا 25</h1>
+      <p>لعبة الصعيد — وزّع، حرّك، واكل بالحصر</p>
+      <div class="sega-bar"><span></span></div>
+    </div>
     <script>
-      window.addEventListener('load', function(ev) {
-        _flutter.loader.loadEntrypoint({}).then(function(engineInitializer) {
-          return engineInitializer.initializeEngine();
-        }).then(function(appRunner) {
-          return appRunner.runApp();
-        });
-      });
+      (function () {
+        var splash = document.getElementById('sega-splash');
+        function hideSplash() {
+          if (!splash || splash.classList.contains('is-hidden')) return;
+          splash.classList.add('is-hidden');
+          setTimeout(function () {
+            if (splash && splash.parentNode) splash.parentNode.removeChild(splash);
+          }, 500);
+        }
+        window.addEventListener('flutter-first-frame', hideSplash);
+        // Safety net for slow/offline starts.
+        setTimeout(hideSplash, 9000);
+      })();
+    </script>
+    <script>
+      (function () {
+        function loadFlutter() {
+          var script = document.createElement('script');
+          script.src = 'flutter_bootstrap.js';
+          script.async = true;
+          document.body.appendChild(script);
+        }
+        var isInvite = /[?&](room|code)=/.test(location.search);
+        if (!isInvite || !('serviceWorker' in navigator)) {
+          loadFlutter();
+          return;
+        }
+        // A returning player can still be served an older cached bundle that
+        // ignores ?room=. Invite links must always run the current build.
+        Promise.resolve()
+          .then(function () {
+            return navigator.serviceWorker.getRegistrations();
+          })
+          .then(function (regs) {
+            return Promise.all(
+              regs.map(function (r) {
+                return r.unregister();
+              })
+            );
+          })
+          .then(function () {
+            return caches.keys();
+          })
+          .then(function (keys) {
+            return Promise.all(
+              keys.map(function (k) {
+                return caches.delete(k);
+              })
+            );
+          })
+          .catch(function () {})
+          .then(loadFlutter);
+      })();
     </script>
   </body>
 </html>

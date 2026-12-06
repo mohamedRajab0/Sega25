@@ -8,6 +8,7 @@ import 'package:flutter/foundation.dart'
 ///
 /// Example:
 /// ```dart
+/// import 'package:firebase_core/firebase_core.dart';
 /// import 'firebase_options.dart';
 /// // ...
 /// await Firebase.initializeApp(
@@ -41,49 +42,46 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyDzmBbtMrLWrdxSKnj0hEF5KLwaEPXUmUA',
-    appId: '1:379437315104:web:c0232ffc3134929080f845',
-    messagingSenderId: '379437315104',
-    projectId: 'sega-25',
-    authDomain: 'sega-25.firebaseapp.com',
-    storageBucket: 'sega-25.firebasestorage.app',
-    measurementId: 'G-6MM3LCWJPJ',
+    apiKey: 'AIzaSyBByfpZaO9cPdilCw9JC3ctZWgOk0PyQBU',
+    appId: '1:1093993735279:web:6d3bfe2147424e58b6199a',
+    messagingSenderId: '1093993735279',
+    projectId: 'sega25-new',
+    authDomain: 'sega25-new.firebaseapp.com',
+    storageBucket: 'sega25-new.firebasestorage.app',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyC54HmWkbPL1mwXSdL6gVwcirrFZ2v11z8',
-    appId: '1:379437315104:android:b5a3f9751869b93c80f845',
-    messagingSenderId: '379437315104',
-    projectId: 'sega-25',
-    storageBucket: 'sega-25.firebasestorage.app',
+    apiKey: 'AIzaSyCb3oZGM8Z7fT3PsR4wlJWwUfYd-luPz2M',
+    appId: '1:1093993735279:android:863d0929d7a09ae8b6199a',
+    messagingSenderId: '1093993735279',
+    projectId: 'sega25-new',
+    storageBucket: 'sega25-new.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyDdMadNz21MTEpOeWLiCiso4oHF38jZLQY',
-    appId: '1:379437315104:ios:094d6edb2c95aaa680f845',
-    messagingSenderId: '379437315104',
-    projectId: 'sega-25',
-    storageBucket: 'sega-25.firebasestorage.app',
+    apiKey: 'AIzaSyAV_ccF7Q3bc9ItYPnaBN8waG10JZo66Yo',
+    appId: '1:1093993735279:ios:f1a55950aed7e51ab6199a',
+    messagingSenderId: '1093993735279',
+    projectId: 'sega25-new',
+    storageBucket: 'sega25-new.firebasestorage.app',
     iosBundleId: 'com.example.sega25',
   );
 
   static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyDdMadNz21MTEpOeWLiCiso4oHF38jZLQY',
-    appId: '1:379437315104:ios:094d6edb2c95aaa680f845',
-    messagingSenderId: '379437315104',
-    projectId: 'sega-25',
-    storageBucket: 'sega-25.firebasestorage.app',
+    apiKey: 'AIzaSyAV_ccF7Q3bc9ItYPnaBN8waG10JZo66Yo',
+    appId: '1:1093993735279:ios:f1a55950aed7e51ab6199a',
+    messagingSenderId: '1093993735279',
+    projectId: 'sega25-new',
+    storageBucket: 'sega25-new.firebasestorage.app',
     iosBundleId: 'com.example.sega25',
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyDzmBbtMrLWrdxSKnj0hEF5KLwaEPXUmUA',
-    appId: '1:379437315104:web:d8850aaa37bd276980f845',
-    messagingSenderId: '379437315104',
-    projectId: 'sega-25',
-    authDomain: 'sega-25.firebaseapp.com',
-    storageBucket: 'sega-25.firebasestorage.app',
-    measurementId: 'G-2R7NST4F82',
+    apiKey: 'AIzaSyBByfpZaO9cPdilCw9JC3ctZWgOk0PyQBU',
+    appId: '1:1093993735279:web:291fbae2b2fd9ab4b6199a',
+    messagingSenderId: '1093993735279',
+    projectId: 'sega25-new',
+    authDomain: 'sega25-new.firebaseapp.com',
+    storageBucket: 'sega25-new.firebasestorage.app',
   );
-
 }

@@ -179,8 +179,7 @@ class AccountProvider extends ChangeNotifier {
       return false;
     } catch (e) {
       debugPrint('Sign up error: $e');
-      _lastAuthError =
-          'حدث خطأ غير متوقع أثناء إنشاء الحساب. حاول مرة أخرى.';
+      _lastAuthError = 'حدث خطأ غير متوقع أثناء إنشاء الحساب. حاول مرة أخرى.';
       return false;
     }
   }
@@ -244,8 +243,7 @@ class AccountProvider extends ChangeNotifier {
       return false;
     } catch (e) {
       debugPrint('Login error: $e');
-      _lastAuthError =
-          'حدث خطأ غير متوقع أثناء تسجيل الدخول. حاول مرة أخرى.';
+      _lastAuthError = 'حدث خطأ غير متوقع أثناء تسجيل الدخول. حاول مرة أخرى.';
       return false;
     }
   }

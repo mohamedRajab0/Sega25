@@ -1,7 +1,7 @@
 name: sega25_game
 description: Sega 25 — 5x5 custodial-capture strategy game (Flutter). Local 2P, vs AI (4 levels), online via Firebase Firestore + Auth, with ELO leaderboards, friends & achievements.
 publish_to: "none"
-version: 1.0.0+1
+version: 1.2.0+3
 homepage: https://github.com/mohamedRajab0/Sega25
 repository: https://github.com/mohamedRajab0/Sega25
 issue_tracker: https://github.com/mohamedRajab0/Sega25/issues
@@ -26,6 +26,7 @@ dependencies:
   image_picker: ^0.8.7+5
   flutter_secure_storage: ^8.0.0
   crypto: ^3.0.2
+  url_launcher: ^6.3.0
 
 dev_dependencies:
   flutter_test:
@@ -37,3 +38,20 @@ flutter:
   assets:
     - assets/
     - assets/sounds/
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Cairo-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Cairo-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Cairo-Black.ttf
+          weight: 900
+    - family: ArefRuqaa
+      fonts:
+        - asset: assets/fonts/ArefRuqaa-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/ArefRuqaa-Bold.ttf
+          weight: 700

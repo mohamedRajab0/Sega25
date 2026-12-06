@@ -17,6 +17,8 @@ A polished 5×5 strategy board game: **place → move → capture** by sandwichi
 
 ## 🎮 Demo
 
+**Live web / PWA:** https://sega25-new.web.app
+
 | Main Menu | Game Board | Online Lobby |
 |---|---|---|
 | <img src="assets/25.png" width="250" alt="Main Menu"> | *add `screenshots/board.png`* | *add `screenshots/lobby.png`* |
@@ -74,7 +76,7 @@ A polished 5×5 strategy board game: **place → move → capture** by sandwichi
 ```
 lib/
   main.dart                # Firebase init + MultiProvider (Locale/Game/Account)
-  firebase_options.dart    # FlutterFire config (sega-25)
+  firebase_options.dart    # FlutterFire config (sega25-new)
   l10n/app_localizations.dart
   models/ {game_state, enums, user, player_account, match_record, cloud_match_record, achievement, friend_request}
   providers/ {game_provider, account_provider, locale_provider}
@@ -113,7 +115,7 @@ flutter --version
 # 2. Install
 flutter pub get
 
-# 3. Firebase (project: sega-25)
+# 3. Firebase (project: sega25-new)
 #    Enable: Authentication (Email/Password), Firestore, Storage
 #    Then apply rules below and create indexes.
 
@@ -162,6 +164,23 @@ service firebase.storage {
   }
 }
 ```
+
+## 🌐 Web / PWA (Live)
+
+- **Live app:** https://sega25-new.web.app
+- **Firebase project:** `sega25-new` (Hosting + Firestore)
+- **Deploy a new build:**
+
+```bash
+flutter build web --release
+firebase deploy --only hosting,firestore:rules --project sega25-new
+```
+
+**Install on phone (no store fees):**
+- **Android (Chrome):** open the live URL → menu → **Install app** / **Add to Home screen**.
+- **iOS (Safari):** open the live URL → Share → **Add to Home Screen**.
+
+The PWA runs full-screen from the home screen. Publishing to Google Play / the App Store is optional and has separate developer fees.
 
 **Required Composite Indexes** (Firestore → Indexes):
 

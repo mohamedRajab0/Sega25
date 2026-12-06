@@ -33,6 +33,22 @@ class AppLocalizations {
       'profile': 'Profile',
       'strategy_game': 'Strategy Game',
       'welcome': 'Welcome,',
+      'brand_tagline': 'The authentic game of Upper Egypt',
+      'brand_footer': 'Made with love in Upper Egypt',
+      'start_subtitle': 'A heritage game, reborn.',
+      'start_welcome': 'Welcome to the Seega of Upper Egypt',
+      'play_as_guest': 'Play as guest',
+      'install_app': 'Install the game',
+      'install_steps':
+          'If the install option is not showing: on Android, open Chrome\'s menu and tap "Install app". On iPhone, tap Share in Safari, then "Add to Home Screen".',
+      'install_done': 'Done! The game is now on your device.',
+      'sign_in_or_up': 'Sign in / Create account',
+      'skip_to_menu': 'Skip straight to the menu',
+      'heritage_badge': 'From the heart of Upper Egypt',
+      'play_local_hint': 'Two players on the same device',
+      'offline_banner':
+          'Offline mode: online play is temporarily unavailable.',
+      'offline_online_hint': 'Available only with an internet connection',
 
       // Difficulty
       'select_difficulty': 'Select Difficulty',
@@ -104,6 +120,14 @@ class AppLocalizations {
       'waiting_opponent': 'Waiting for opponent...',
       'game_id': 'Game ID',
       'copy': 'Copy',
+      'chat': 'Chat',
+      'chat_hint': 'Type a message...',
+      'send': 'Send',
+      'no_messages': 'No messages yet. Say hi!',
+      'message_failed': 'Could not send the message. Try again.',
+      'new_chat_message': 'New message from your opponent',
+      'open_chat': 'Open chat',
+      'guest': 'Guest',
 
       // Game Phases & Colors
       'placement_phase': 'Placement Phase',
@@ -163,6 +187,66 @@ class AppLocalizations {
       'join': 'Join',
       'waiting_for_player': 'Waiting for another player...',
       'share_game_id': 'Share this Game ID with your friend',
+      'open_room': 'Enter room',
+      'copied': 'Game ID copied',
+      'room_not_found': 'Game not found. Check the ID and try again.',
+      'online_hint':
+          'Play a quick match with the first available player, or create a private room and share its code.',
+      'quick_match': 'Quick match',
+      'quick_match_hint':
+          'We will pair you with the first available player. If no one is waiting, we will open a public room for you.',
+      'quick_match_searching': 'Looking for a match...',
+      'public_room': 'Public room',
+      'private_room': 'Private room',
+      'public_waiting_title': 'Waiting for any player',
+      'public_waiting_body':
+          'This room is public. The first player who joins starts the match automatically. You can also share the invite.',
+      'online_footer':
+          'Online play needs an internet connection. Chat is available inside the match.',
+      'online_waiting_title': 'Waiting for your friend',
+      'online_waiting_body':
+          'Share the room code. The match starts as soon as they join.',
+      'online_joined_title': 'Your friend joined!',
+      'online_joined_body': 'Enter the room and start the match.',
+      'waiting_opponent_short': 'Waiting for opponent...',
+      'opponent_left': 'Your opponent left the match.',
+      'opponent_left_body':
+          'The match was abandoned. Head back and start a new room.',
+      'opponent_offline': 'Your opponent is offline right now.',
+      'opponent_offline_body':
+          'Wait a moment for them to reconnect. If they do not come back, leave and start a new room.',
+      'room_full': 'This room is full or the match already started.',
+      'cannot_join_own': 'You cannot join your own room.',
+      'cancel_room': 'Cancel room',
+      'leave_match': 'Leave match',
+      'leave_confirm':
+          'Leave the match? Your opponent will be notified.',
+      'stay': 'Keep playing',
+      'leave': 'Leave',
+      'copy_code': 'Copy code',
+      'room_code': 'Room code',
+      'share_room': 'Share this code with your friend',
+      'share_on_whatsapp': 'Share on WhatsApp',
+      'invite_title': 'You have been invited to a match!',
+      'invite_body':
+          'Room {code} is waiting for you. Join as a guest in one tap.',
+      'join_match_now': 'Join the match',
+      'invite_message':
+          'Let\'s play Sega 25 👇\nOpen this link and you will be inside my room:\n{link}\n\nOr enter room code: {code}\nFree online play, no sign-up needed.',
+      'link_copied': 'Invite link copied',
+      'share_result': 'Share result',
+      'share_result_message':
+          'I just played Sega 25 and finished {red}-{gold}! Can you beat me?\n{link}',
+      'share_copied': 'Text copied',
+      'you_are': 'You are',
+      'opponent': 'Opponent',
+      'host': 'Host',
+      'guest_player': 'Guest',
+      'turn_yours': 'Your turn',
+      'turn_theirs': "Opponent's turn",
+      'match_finished': 'Match finished',
+      'online_ready': 'Ready',
+      'back_to_lobby': 'Back to rooms',
       'clear': 'Clear',
 
       // Errors
@@ -185,6 +269,22 @@ class AppLocalizations {
       'statistics': 'الإحصائيات',
       'profile': 'الملف الشخصي',
       'strategy_game': 'لعبة استراتيجية',
+      'brand_tagline': 'لعبة الصعيد الأصيلة',
+      'brand_footer': 'صُنعت بحب في الصعيد',
+      'start_subtitle': 'لعبة الأجداد... بروح جديدة.',
+      'start_welcome': 'أهلاً بيك في سيجة الصعيد',
+      'play_as_guest': 'العب كضيف',
+      'install_app': 'ثبّت اللعبة على جهازك',
+      'install_steps':
+          'لو التثبيت مش ظاهر: على أندرويد من Chrome دوس على قائمة ⋮ واختار «تثبيت التطبيق». على آيفون من Safari دوس «مشاركة» واختار «إضافة إلى الشاشة الرئيسية».',
+      'install_done': 'تمام! اللعبة بقت على جهازك.',
+      'sign_in_or_up': 'تسجيل الدخول / حساب جديد',
+      'skip_to_menu': 'دخول سريع للقائمة',
+      'heritage_badge': 'من قلب الصعيد',
+      'play_local_hint': 'لاعبين على نفس الجهاز',
+      'offline_banner':
+          'وضع أوفلاين: اللعب أونلاين متوقف مؤقتًا لحد ما الاتصال يرجع.',
+      'offline_online_hint': 'متاح فقط عند الاتصال بالإنترنت',
       'welcome': 'مرحبًا،',
 
       // Difficulty
@@ -257,6 +357,14 @@ class AppLocalizations {
       'waiting_opponent': 'في انتظار الخصم...',
       'game_id': 'معرف اللعبة',
       'copy': 'نسخ',
+      'chat': 'الدردشة',
+      'chat_hint': 'اكتب رسالة...',
+      'send': 'إرسال',
+      'no_messages': 'مفيش رسائل لسه. ابدأ الكلام!',
+      'message_failed': 'تعذر إرسال الرسالة. حاول تاني.',
+      'new_chat_message': 'وصلتك رسالة جديدة من الخصم',
+      'open_chat': 'افتح الشات',
+      'guest': 'ضيف',
 
       // Game Phases & Colors
       'placement_phase': 'مرحلة التوزيع',
@@ -314,6 +422,64 @@ class AppLocalizations {
       'join': 'انضم',
       'waiting_for_player': 'في انتظار لاعب آخر...',
       'share_game_id': 'شارك معرف اللعبة هذا مع صديقك',
+      'open_room': 'ادخل الغرفة',
+      'copied': 'تم نسخ معرف اللعبة',
+      'room_not_found': 'اللعبة مش موجودة. راجع الكود وحاول تاني.',
+      'online_hint':
+          'العب ماتش سريع مع أول لاعب متاح، أو اعمل غرفة خاصة وابعت الكود لصاحبك.',
+      'quick_match': 'لعب سريع',
+      'quick_match_hint':
+          'هنوصلك بأول لاعب متاح. لو مفيش حد مستني، هنعملك غرفة عامة وتستنى لحظة.',
+      'quick_match_searching': 'بندور على ماتش...',
+      'public_room': 'غرفة عامة',
+      'private_room': 'غرفة خاصة',
+      'public_waiting_title': 'مستنيين أي لاعب',
+      'public_waiting_body':
+          'الغرفة دي عامة. أول لاعب يدخل هيبدأ الماتش على طول. تقدر كمان تبعت الدعوة لصاحبك.',
+      'online_footer':
+          'اللعب أونلاين محتاج اتصال بالإنترنت. الدردشة متاحة جوه الماتش.',
+      'online_waiting_title': 'مستنيين صاحبك',
+      'online_waiting_body':
+          'ابعت كود الغرفة لصاحبك. الماتش هيبدأ أول ما ينضم.',
+      'online_joined_title': 'صاحبك انضم!',
+      'online_joined_body': 'ادخل الغرفة وابدأ الماتش.',
+      'waiting_opponent_short': 'مستنيين الخصم...',
+      'opponent_left': 'الخصم خرج من الماتش.',
+      'opponent_left_body':
+          'الماتش اتلغى لأن الخصم خرج. ارجع واعمل غرفة جديدة.',
+      'opponent_offline': 'الخصم مش متصل دلوقتي.',
+      'opponent_offline_body':
+          'استنى شوية يمكن يرجع. لو مرجعش، اخرج واعمل غرفة جديدة.',
+      'room_full': 'الغرفة مشغولة أو الماتش بدأ خلاص.',
+      'cannot_join_own': 'مش ممكن تنضم لغرفتك.',
+      'cancel_room': 'إلغاء الغرفة',
+      'leave_match': 'خروج من الماتش',
+      'leave_confirm': 'تحب تخرج من الماتش؟ الخصم هيعرف إنك خرجت.',
+      'stay': 'أكمل اللعب',
+      'leave': 'خروج',
+      'copy_code': 'انسخ الكود',
+      'room_code': 'كود الغرفة',
+      'share_room': 'شارك الكود ده مع صاحبك',
+      'share_on_whatsapp': 'ابعتها على واتساب',
+      'invite_title': 'صاحبك عزمك على ماتش!',
+      'invite_body': 'غرفة {code} مستنياك. ادخل كضيف على طول من غير تسجيل.',
+      'join_match_now': 'دخول الماتش',
+      'invite_message':
+          'تعالى العب معايا سيجة 25 👇\nافتح اللينك وهتلاقي نفسك جوه الغرفة:\n{link}\n\nأو اكتب كود الغرفة: {code}\nاللعب أونلاين مجاني ومش محتاج تسجيل.',
+      'link_copied': 'تم نسخ لينك الدعوة',
+      'share_result': 'شارك النتيجة',
+      'share_result_message':
+          'لعبت سيجة 25 وخلصت {red}-{gold}! تقدر تتحداني من هنا:\n{link}',
+      'share_copied': 'تم نسخ النص',
+      'you_are': 'أنت',
+      'opponent': 'الخصم',
+      'host': 'المضيف',
+      'guest_player': 'الضيف',
+      'turn_yours': 'دورك',
+      'turn_theirs': 'دور الخصم',
+      'match_finished': 'الماتش خلص',
+      'online_ready': 'جاهز',
+      'back_to_lobby': 'رجوع للغرف',
       'clear': 'مسح',
 
       // Errors
@@ -344,6 +510,20 @@ class AppLocalizations {
   String get profile => translate('profile');
   String get strategyGame => translate('strategy_game');
   String get welcome => translate('welcome');
+  String get brandTagline => translate('brand_tagline');
+  String get brandFooter => translate('brand_footer');
+  String get startSubtitle => translate('start_subtitle');
+  String get startWelcome => translate('start_welcome');
+  String get playAsGuest => translate('play_as_guest');
+  String get installApp => translate('install_app');
+  String get installSteps => translate('install_steps');
+  String get installDone => translate('install_done');
+  String get signInOrUp => translate('sign_in_or_up');
+  String get skipToMenu => translate('skip_to_menu');
+  String get heritageBadge => translate('heritage_badge');
+  String get playLocalHint => translate('play_local_hint');
+  String get offlineBanner => translate('offline_banner');
+  String get offlineOnlineHint => translate('offline_online_hint');
 
   String get selectDifficulty => translate('select_difficulty');
   String get easy => translate('easy');
@@ -409,6 +589,14 @@ class AppLocalizations {
   String get waitingOpponent => translate('waiting_opponent');
   String get gameId => translate('game_id');
   String get copy => translate('copy');
+  String get chat => translate('chat');
+  String get chatHint => translate('chat_hint');
+  String get send => translate('send');
+  String get noMessages => translate('no_messages');
+  String get messageFailed => translate('message_failed');
+  String get newChatMessage => translate('new_chat_message');
+  String get openChat => translate('open_chat');
+  String get guest => translate('guest');
 
   // Game Phases & Colors
   String get placementPhase => translate('placement_phase');
@@ -456,6 +644,63 @@ class AppLocalizations {
   String get join => translate('join');
   String get waitingForPlayer => translate('waiting_for_player');
   String get shareGameId => translate('share_game_id');
+  String get openRoom => translate('open_room');
+  String get copied => translate('copied');
+  String get roomNotFound => translate('room_not_found');
+  String get onlineHint => translate('online_hint');
+  String get quickMatch => translate('quick_match');
+  String get quickMatchHint => translate('quick_match_hint');
+  String get quickMatchSearching => translate('quick_match_searching');
+  String get publicRoom => translate('public_room');
+  String get privateRoom => translate('private_room');
+  String get publicWaitingTitle => translate('public_waiting_title');
+  String get publicWaitingBody => translate('public_waiting_body');
+  String get onlineFooter => translate('online_footer');
+  String get onlineWaitingTitle => translate('online_waiting_title');
+  String get onlineWaitingBody => translate('online_waiting_body');
+  String get onlineJoinedTitle => translate('online_joined_title');
+  String get onlineJoinedBody => translate('online_joined_body');
+  String get waitingOpponentShort => translate('waiting_opponent_short');
+  String get opponentLeft => translate('opponent_left');
+  String get opponentLeftBody => translate('opponent_left_body');
+  String get opponentOffline => translate('opponent_offline');
+  String get opponentOfflineBody => translate('opponent_offline_body');
+  String get roomFull => translate('room_full');
+  String get cannotJoinOwn => translate('cannot_join_own');
+  String get cancelRoom => translate('cancel_room');
+  String get leaveMatch => translate('leave_match');
+  String get leaveConfirm => translate('leave_confirm');
+  String get stay => translate('stay');
+  String get leave => translate('leave');
+  String get copyCode => translate('copy_code');
+  String get roomCode => translate('room_code');
+  String get shareRoom => translate('share_room');
+  String get shareOnWhatsapp => translate('share_on_whatsapp');
+  String get inviteTitle => translate('invite_title');
+  String inviteBody(String code) =>
+      translate('invite_body').replaceAll('{code}', code);
+  String get joinMatchNow => translate('join_match_now');
+  String inviteMessage(String code, String link) =>
+      translate('invite_message')
+          .replaceAll('{code}', code)
+          .replaceAll('{link}', link);
+  String get linkCopied => translate('link_copied');
+  String get shareResult => translate('share_result');
+  String shareResultMessage(int red, int gold, String link) =>
+      translate('share_result_message')
+          .replaceAll('{red}', '$red')
+          .replaceAll('{gold}', '$gold')
+          .replaceAll('{link}', link);
+  String get shareCopied => translate('share_copied');
+  String get youAre => translate('you_are');
+  String get opponent => translate('opponent');
+  String get host => translate('host');
+  String get guestPlayer => translate('guest_player');
+  String get turnYours => translate('turn_yours');
+  String get turnTheirs => translate('turn_theirs');
+  String get matchFinished => translate('match_finished');
+  String get onlineReady => translate('online_ready');
+  String get backToLobby => translate('back_to_lobby');
   String get clear => translate('clear');
 
   String get error => translate('error');
