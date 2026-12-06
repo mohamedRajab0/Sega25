@@ -20,7 +20,7 @@ class AppLocalizations {
   static final Map<String, Map<String, String>> _localizedValues = {
     'en': {
       // Main Menu
-      'app_name': 'Sega 25',
+      'app_name': 'SEGA-25',
       'login': 'Login',
       'signup': 'Sign Up',
       'logout': 'Logout',
@@ -36,7 +36,7 @@ class AppLocalizations {
       'brand_tagline': 'The authentic game of Upper Egypt',
       'brand_footer': 'Made with love in Upper Egypt',
       'start_subtitle': 'A heritage game, reborn.',
-      'start_welcome': 'Welcome to the Seega of Upper Egypt',
+      'start_welcome': 'Welcome to SEGA-25',
       'play_as_guest': 'Play as guest',
       'install_app': 'Install the game',
       'install_steps':
@@ -69,7 +69,7 @@ class AppLocalizations {
 
       // Signup Screen
       'create_new_account': 'Create New Account',
-      'join_community': 'Join Sega 25 Community',
+      'join_community': 'Join the SEGA-25 community',
       'email': 'Email',
       'age': 'Age',
       'confirm_password': 'Confirm Password',
@@ -232,11 +232,11 @@ class AppLocalizations {
           'Room {code} is waiting for you. Join as a guest in one tap.',
       'join_match_now': 'Join the match',
       'invite_message':
-          'Let\'s play Sega 25 👇\nOpen this link and you will be inside my room:\n{link}\n\nOr enter room code: {code}\nFree online play, no sign-up needed.',
+          'Let\'s play SEGA-25 👇\nOpen this link and you will be inside my room:\n{link}\n\nOr enter room code: {code}\nFree online play, no sign-up needed.',
       'link_copied': 'Invite link copied',
       'share_result': 'Share result',
       'share_result_message':
-          'I just played Sega 25 and finished {red}-{gold}! Can you beat me?\n{link}',
+          'I just played SEGA-25 and finished {red}-{gold}! Can you beat me?\n{link}',
       'share_copied': 'Text copied',
       'you_are': 'You are',
       'opponent': 'Opponent',
@@ -257,7 +257,7 @@ class AppLocalizations {
     },
     'ar': {
       // Main Menu
-      'app_name': 'سيجا 25',
+      'app_name': 'SEGA-25',
       'login': 'تسجيل الدخول',
       'signup': 'إنشاء حساب',
       'logout': 'تسجيل الخروج',
@@ -272,7 +272,7 @@ class AppLocalizations {
       'brand_tagline': 'لعبة الصعيد الأصيلة',
       'brand_footer': 'صُنعت بحب في الصعيد',
       'start_subtitle': 'لعبة الأجداد... بروح جديدة.',
-      'start_welcome': 'أهلاً بيك في سيجة الصعيد',
+      'start_welcome': 'أهلاً بيك في SEGA-25',
       'play_as_guest': 'العب كضيف',
       'install_app': 'ثبّت اللعبة على جهازك',
       'install_steps':
@@ -306,7 +306,7 @@ class AppLocalizations {
 
       // Signup Screen
       'create_new_account': 'إنشاء حساب جديد',
-      'join_community': 'انضم إلى مجتمع سيجا 25',
+      'join_community': 'انضم إلى مجتمع SEGA-25',
       'email': 'البريد الإلكتروني',
       'age': 'العمر',
       'confirm_password': 'تأكيد كلمة المرور',
@@ -465,11 +465,11 @@ class AppLocalizations {
       'invite_body': 'غرفة {code} مستنياك. ادخل كضيف على طول من غير تسجيل.',
       'join_match_now': 'دخول الماتش',
       'invite_message':
-          'تعالى العب معايا سيجة 25 👇\nافتح اللينك وهتلاقي نفسك جوه الغرفة:\n{link}\n\nأو اكتب كود الغرفة: {code}\nاللعب أونلاين مجاني ومش محتاج تسجيل.',
+          'تعالى العب معايا SEGA-25 👇\nافتح اللينك وهتلاقي نفسك جوه الغرفة:\n{link}\n\nأو اكتب كود الغرفة: {code}\nاللعب أونلاين مجاني ومش محتاج تسجيل.',
       'link_copied': 'تم نسخ لينك الدعوة',
       'share_result': 'شارك النتيجة',
       'share_result_message':
-          'لعبت سيجة 25 وخلصت {red}-{gold}! تقدر تتحداني من هنا:\n{link}',
+          'لعبت SEGA-25 وخلصت {red}-{gold}! تقدر تتحداني من هنا:\n{link}',
       'share_copied': 'تم نسخ النص',
       'you_are': 'أنت',
       'opponent': 'الخصم',

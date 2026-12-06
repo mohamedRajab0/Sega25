@@ -51,7 +51,7 @@ class Sega25App extends StatelessWidget {
       child: Consumer<LocaleProvider>(
         builder: (context, localeProvider, child) {
           return MaterialApp(
-            title: 'Sega 25',
+            title: 'SEGA-25',
             debugShowCheckedModeBanner: false,
             theme: gameTheme,
             locale: localeProvider.locale,

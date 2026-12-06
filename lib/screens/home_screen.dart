@@ -8,7 +8,7 @@ class HomeScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('لعبة سيجا 25')),
+      appBar: AppBar(title: const Text('SEGA-25')),
       body: Center(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,

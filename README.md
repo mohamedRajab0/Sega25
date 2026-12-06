@@ -1,4 +1,4 @@
-# Sega 25 — Strategy Board Game
+# SEGA-25 — Strategy Board Game
 
 > Flutter 3.4+ • Dart • Firebase • Provider • 5×5 custodial capture
 
@@ -248,7 +248,7 @@ Lint: `flutter_lints ^4.0.0` via `analysis_options.yaml` (`include: package:flut
 
 ---
 
-## ♟️ Sega 25 Rules (summary)
+## ♟️ SEGA-25 Rules (summary)
 
 1. 5×5 board, center blocked.  
 2. Placement: 2 pieces per turn, not center.  
