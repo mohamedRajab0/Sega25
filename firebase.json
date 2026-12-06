@@ -5,10 +5,23 @@
   },
   "hosting": {
     "public": "build/web",
+    "cleanUrls": true,
     "ignore": [
       "firebase.json",
       "**/.*",
       "**/node_modules/**"
+    ],
+    "redirects": [
+      {
+        "source": "/app",
+        "destination": "/download",
+        "type": 301
+      },
+      {
+        "source": "/apk",
+        "destination": "/download",
+        "type": 301
+      }
     ],
     "rewrites": [
       {
