@@ -8,7 +8,7 @@ import 'web_launch.dart';
 /// The web build accepts `?room=CODE` so a WhatsApp link can drop a friend
 /// straight into the host's room without typing a code or creating an account.
 class InviteService {
-  static const String baseUrl = 'https://sega25-new.web.app';
+  static const String baseUrl = 'https://sega25.web.app';
 
   /// Room codes never contain these characters (I/O/0/1) to avoid confusion.
   static const String _codeAlphabet = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';

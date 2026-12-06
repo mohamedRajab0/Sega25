@@ -1,5 +1,6 @@
 {
   "projects": {
-    "default": "sega25-new"
+    "default": "sega25-new",
+    "hosting": "sega25"
   }
 }

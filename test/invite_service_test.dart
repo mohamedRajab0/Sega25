@@ -20,7 +20,7 @@ void main() {
     test('builds the deep link used in WhatsApp invitations', () {
       expect(
         InviteService.roomLink('byykmr'),
-        'https://sega25-new.web.app/?room=BYYKMR',
+        'https://sega25.web.app/?room=BYYKMR',
       );
     });
   });

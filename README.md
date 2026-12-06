@@ -17,7 +17,8 @@ A polished 5×5 strategy board game: **place → move → capture** by sandwichi
 
 ## 🎮 Demo
 
-**Live web / PWA:** https://sega25-new.web.app
+**Live web / PWA:** https://sega25.web.app  
+**Android download:** https://sega25.web.app/download
 
 | Main Menu | Game Board | Online Lobby |
 |---|---|---|
@@ -167,13 +168,16 @@ service firebase.storage {
 
 ## 🌐 Web / PWA (Live)
 
-- **Live app:** https://sega25-new.web.app
-- **Firebase project:** `sega25-new` (Hosting + Firestore)
+- **Live app:** https://sega25.web.app
+- **Android download page:** https://sega25.web.app/download
+- **Hosting project:** `sega25` (static web build only)
+- **Backend project:** `sega25-new` (Auth + Firestore + Storage)
 - **Deploy a new build:**
 
 ```bash
 flutter build web --release
-firebase deploy --only hosting,firestore:rules --project sega25-new
+firebase deploy --only hosting --project sega25
+firebase deploy --only firestore:rules,firestore:indexes --project sega25-new
 ```
 
 **Install on phone (no store fees):**

@@ -13,7 +13,7 @@ class GrowthAnalytics {
 
   static final GrowthAnalytics instance = GrowthAnalytics._();
 
-  static const String appVersion = '1.2.0';
+  static const String appVersion = '1.2.1';
 
   final String _sessionId =
       '${DateTime.now().millisecondsSinceEpoch}-${Random().nextInt(1 << 20)}';
