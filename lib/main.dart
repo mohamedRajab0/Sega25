@@ -10,6 +10,7 @@ import 'providers/locale_provider.dart';
 import 'services/online_service.dart';
 import 'services/invite_service.dart';
 import 'services/growth_analytics.dart';
+import 'services/retention_tracker.dart';
 import 'l10n/app_localizations.dart';
 import 'theme/design_tokens.dart';
 
@@ -25,10 +26,7 @@ Future<void> main() async {
     debugPrint('$st');
   }
   final inviteCode = InviteService.captureFromLaunchUrl();
-  GrowthAnalytics.instance.log(
-    'app_open',
-    data: inviteCode == null ? null : {'invite': inviteCode},
-  );
+  await RetentionTracker.start(inviteCode: inviteCode);
   if (inviteCode != null) {
     GrowthAnalytics.instance.log('invite_opened', data: {'code': inviteCode});
   }

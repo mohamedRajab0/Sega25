@@ -20,10 +20,17 @@ class OnlineLobbyScreen extends StatefulWidget {
   /// When true the lobby joins [initialCode] immediately after the first frame.
   final bool autoJoin;
 
+  /// When true quick match starts automatically after the first frame.
+  ///
+  /// Used by the "Play now" button so a new player lands in a match with a
+  /// single tap.
+  final bool autoQuickMatch;
+
   const OnlineLobbyScreen({
     super.key,
     this.initialCode,
     this.autoJoin = false,
+    this.autoQuickMatch = false,
   });
 
   @override
@@ -47,6 +54,10 @@ class _OnlineLobbyScreenState extends State<OnlineLobbyScreen> {
           if (mounted) _joinRoom();
         });
       }
+    } else if (widget.autoQuickMatch) {
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted) _quickMatch();
+      });
     }
   }
 
@@ -98,7 +109,10 @@ class _OnlineLobbyScreenState extends State<OnlineLobbyScreen> {
   Future<void> _quickMatch() async {
     if (_busy) return;
     setState(() => _busy = true);
-    GrowthAnalytics.instance.log('quick_match_started');
+    GrowthAnalytics.instance.log(
+      'quick_match_started',
+      data: {'source': widget.autoQuickMatch ? 'play_now' : 'lobby'},
+    );
     try {
       final l10n = AppLocalizations.of(context);
       final account = context.read<AccountProvider>();

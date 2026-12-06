@@ -215,6 +215,24 @@ Cloud sync is automatic: `AccountProvider` records results via `recordGameResult
 
 ---
 
+## 📈 Growth analytics
+
+`events` is a write-only Firestore collection (`read: false`), inspected from
+the Firebase Console. Every event carries an anonymous `installId` that lives
+only on the device (`RetentionTracker`), so sessions can be joined without an
+account.
+
+| Event | When |
+| --- | --- |
+| `install` | First launch on a device (once per install). |
+| `app_open` | First launch of each local day; includes `day` (days since install). |
+| `retention_d1` / `retention_d7` | Opened again exactly on day 1 / day 7. |
+| `play_now_tapped` | The primary CTA was used (`source`: start or menu). |
+| `quick_match_started/joined/created/failed` | Quick match funnel. |
+
+`app_open` is deduplicated by a daily document id, so multiple launches in the
+same day count once. Use the `day` index to rebuild the full retention curve.
+
 ## 🎯 Rating (ELO)
 
 - Start 1200, K-factor: AI 40, Local 20, Online 32 — standard chess formula, shown on profile / friends / leaderboards.

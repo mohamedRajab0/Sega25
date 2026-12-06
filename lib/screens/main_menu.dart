@@ -87,6 +87,34 @@ class _MainMenuScreenState extends State<MainMenuScreen>
     );
   }
 
+  /// Starts quick match with one tap, creating a guest profile if needed.
+  Future<void> _playNow() async {
+    final l10n = AppLocalizations.of(context);
+    final account = context.read<AccountProvider>();
+    GrowthAnalytics.instance.log('play_now_tapped', data: {'source': 'menu'});
+
+    if (account.account == null &&
+        account.cloudUser == null &&
+        account.userId == null) {
+      await account.createGuestAccount(name: l10n.guest);
+    }
+    if (!mounted) return;
+
+    if (account.isOfflineMode) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text(l10n.offlineOnlineHint)),
+      );
+      return;
+    }
+
+    Navigator.push(
+      context,
+      MaterialPageRoute(
+        builder: (_) => const OnlineLobbyScreen(autoQuickMatch: true),
+      ),
+    );
+  }
+
   void _showDifficultyDialog() {
     final l10n = AppLocalizations.of(context);
     showDialog<void>(
@@ -257,12 +285,20 @@ class _MainMenuScreenState extends State<MainMenuScreen>
                           ),
                         const SizedBox(height: 22),
                         _menuCard(
+                          title: l10n.playNow,
+                          subtitle: l10n.playNowHint,
+                          icon: Icons.bolt,
+                          accent: SegaTokens.gold,
+                          onTap: _playNow,
+                          featured: true,
+                        ),
+                        const SizedBox(height: 12),
+                        _menuCard(
                           title: l10n.playVsAi,
                           subtitle: l10n.selectDifficulty,
                           icon: Icons.smart_toy_outlined,
                           accent: SegaTokens.gold,
                           onTap: _showDifficultyDialog,
-                          featured: true,
                         ),
                         const SizedBox(height: 12),
                         _menuCard(

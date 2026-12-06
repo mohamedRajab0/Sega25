@@ -4,6 +4,7 @@ import 'package:provider/provider.dart';
 
 import '../l10n/app_localizations.dart';
 import '../providers/account_provider.dart';
+import '../services/growth_analytics.dart';
 import '../services/invite_service.dart';
 import '../services/pwa_install.dart';
 import '../theme/design_tokens.dart';
@@ -12,6 +13,7 @@ import '../widgets/language_switcher.dart';
 import 'auth_login_screen.dart';
 import 'auth_signup_screen.dart';
 import 'main_menu.dart';
+import 'online_lobby.dart';
 
 class StartScreen extends StatefulWidget {
   const StartScreen({super.key});
@@ -45,6 +47,38 @@ class _StartScreenState extends State<StartScreen> {
     Navigator.pushReplacement(
       context,
       MaterialPageRoute(builder: (_) => const MainMenuScreen()),
+    );
+  }
+
+  /// One tap from the first screen to an online match.
+  ///
+  /// Creates a guest profile silently when needed, then opens the lobby with
+  /// quick match already running. This is the main player-acquisition path:
+  /// no sign-up, no menu hopping.
+  Future<void> _playNow(BuildContext context) async {
+    final l10n = AppLocalizations.of(context);
+    final accountProv = context.read<AccountProvider>();
+    GrowthAnalytics.instance.log('play_now_tapped', data: {'source': 'start'});
+
+    if (accountProv.account == null &&
+        accountProv.cloudUser == null &&
+        accountProv.userId == null) {
+      await accountProv.createGuestAccount(name: l10n.guest);
+    }
+    if (!context.mounted) return;
+
+    if (accountProv.isOfflineMode) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text(l10n.offlineOnlineHint)),
+      );
+      return;
+    }
+
+    Navigator.pushReplacement(
+      context,
+      MaterialPageRoute(
+        builder: (_) => const OnlineLobbyScreen(autoQuickMatch: true),
+      ),
     );
   }
 
@@ -265,15 +299,25 @@ class _StartScreenState extends State<StartScreen> {
                       ],
                       const SizedBox(height: 30),
                       SaidiButton(
+                        label: l10n.playNow,
+                        icon: Icons.bolt,
+                        onPressed: () => _playNow(context),
+                      ),
+                      const SizedBox(height: 12),
+                      SaidiOutlineButton(
                         label: l10n.signInOrUp,
                         icon: Icons.person_add_alt_1_outlined,
                         onPressed: () => _goToAuth(context),
                       ),
-                      const SizedBox(height: 12),
-                      SaidiOutlineButton(
-                        label: l10n.playAsGuest,
-                        icon: Icons.play_circle_outline,
+                      const SizedBox(height: 6),
+                      TextButton.icon(
                         onPressed: () => _playAsGuest(context),
+                        icon: const Icon(Icons.play_circle_outline, size: 18),
+                        label: Text(l10n.playAsGuest),
+                        style: TextButton.styleFrom(
+                          foregroundColor: SegaTokens.sand,
+                          textStyle: const TextStyle(fontSize: 13),
+                        ),
                       ),
                       if (kIsWeb && !PwaInstall.isStandalone) ...[
                         const SizedBox(height: 4),

@@ -37,6 +37,9 @@ class AppLocalizations {
       'brand_footer': 'Made with love in Upper Egypt',
       'start_subtitle': 'A heritage game, reborn.',
       'start_welcome': 'Welcome to SEGA-25',
+      'play_now': 'Play now',
+      'play_now_hint':
+          'Jump straight into the first available online match. No sign-up needed.',
       'play_as_guest': 'Play as guest',
       'install_app': 'Install the game',
       'install_steps':
@@ -273,6 +276,9 @@ class AppLocalizations {
       'brand_footer': 'صُنعت بحب في الصعيد',
       'start_subtitle': 'لعبة الأجداد... بروح جديدة.',
       'start_welcome': 'أهلاً بيك في SEGA-25',
+      'play_now': 'العب دلوقتي',
+      'play_now_hint':
+          'ادخل على أول ماتش أونلاين متاح على طول، من غير تسجيل.',
       'play_as_guest': 'العب كضيف',
       'install_app': 'ثبّت اللعبة على جهازك',
       'install_steps':
@@ -514,6 +520,8 @@ class AppLocalizations {
   String get brandFooter => translate('brand_footer');
   String get startSubtitle => translate('start_subtitle');
   String get startWelcome => translate('start_welcome');
+  String get playNow => translate('play_now');
+  String get playNowHint => translate('play_now_hint');
   String get playAsGuest => translate('play_as_guest');
   String get installApp => translate('install_app');
   String get installSteps => translate('install_steps');

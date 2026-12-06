@@ -13,10 +13,22 @@ class GrowthAnalytics {
 
   static final GrowthAnalytics instance = GrowthAnalytics._();
 
-  static const String appVersion = '1.2.2';
+  static const String appVersion = '1.2.3';
 
   final String _sessionId =
       '${DateTime.now().millisecondsSinceEpoch}-${Random().nextInt(1 << 20)}';
+
+  String? _installId;
+
+  /// Anonymous, device-local id shared by every event from this install.
+  ///
+  /// It contains no personal data and is only used to join events from the same
+  /// player across sessions (D1/D7 retention, returning players).
+  String? get installId => _installId;
+
+  void setInstallId(String value) {
+    _installId = value;
+  }
 
   /// Fire-and-forget so UI actions never wait on analytics.
   ///
@@ -38,6 +50,7 @@ class GrowthAnalytics {
         'session': _sessionId,
         'platform': kIsWeb ? 'web' : defaultTargetPlatform.name,
         'version': appVersion,
+        if (_installId != null) 'installId': _installId,
         'createdAt': FieldValue.serverTimestamp(),
       };
       if (data != null) payload.addAll(data);
