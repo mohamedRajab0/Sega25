@@ -13,12 +13,14 @@ class GrowthAnalytics {
 
   static final GrowthAnalytics instance = GrowthAnalytics._();
 
-  static const String appVersion = '1.2.3';
+  static const String appVersion = '1.2.4';
 
   final String _sessionId =
       '${DateTime.now().millisecondsSinceEpoch}-${Random().nextInt(1 << 20)}';
 
   String? _installId;
+
+  Map<String, String> _acquisition = const {};
 
   /// Anonymous, device-local id shared by every event from this install.
   ///
@@ -28,6 +30,11 @@ class GrowthAnalytics {
 
   void setInstallId(String value) {
     _installId = value;
+  }
+
+  /// First-touch campaign, attached to every event as `acq_*` fields.
+  void setAcquisition(Map<String, String> value) {
+    _acquisition = value;
   }
 
   /// Fire-and-forget so UI actions never wait on analytics.
@@ -51,6 +58,7 @@ class GrowthAnalytics {
         'platform': kIsWeb ? 'web' : defaultTargetPlatform.name,
         'version': appVersion,
         if (_installId != null) 'installId': _installId,
+        for (final entry in _acquisition.entries) 'acq_${entry.key}': entry.value,
         'createdAt': FieldValue.serverTimestamp(),
       };
       if (data != null) payload.addAll(data);

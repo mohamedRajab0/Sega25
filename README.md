@@ -230,6 +230,10 @@ account.
 | `play_now_tapped` | The primary CTA was used (`source`: start or menu). |
 | `quick_match_started/joined/created/failed` | Quick match funnel. |
 
+Every event also carries first-touch campaign fields (`acq_source`, `acq_medium`,
+`acq_campaign`, `acq_ref`) captured from `utm_*` query parameters. Campaign
+links and ready-to-post content live in [`marketing/`](marketing/).
+
 `app_open` is deduplicated by a daily document id, so multiple launches in the
 same day count once. Use the `day` index to rebuild the full retention curve.
 

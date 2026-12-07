@@ -59,7 +59,29 @@ class InviteService {
   }
 
   static String roomLink(String code) {
-    return '$baseUrl/?room=${code.toUpperCase()}';
+    final uri = Uri.parse(baseUrl).replace(queryParameters: {
+      'room': code.toUpperCase(),
+      'utm_source': 'player_share',
+      'utm_medium': 'whatsapp',
+      'utm_campaign': 'room_invite',
+    });
+    return uri.toString();
+  }
+
+  /// General "share the game" link, tagged for campaign attribution.
+  static String appLink({
+    String source = 'player_share',
+    String medium = 'whatsapp',
+    String campaign = 'organic',
+    String? ref,
+  }) {
+    final uri = Uri.parse(baseUrl).replace(queryParameters: {
+      'utm_source': source,
+      'utm_medium': medium,
+      'utm_campaign': campaign,
+      if (ref != null && ref.isNotEmpty) 'ref': ref,
+    });
+    return uri.toString();
   }
 
   /// Opens WhatsApp with the message prefilled. Returns false when the

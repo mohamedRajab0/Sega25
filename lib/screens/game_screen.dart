@@ -845,7 +845,13 @@ class _GameScreenState extends State<GameScreen> {
       },
     );
     final text = l10n.shareResultMessage(
-        redCount, goldCount, InviteService.baseUrl);
+      redCount,
+      goldCount,
+      InviteService.appLink(
+        campaign: 'result_share',
+        ref: GrowthAnalytics.instance.installId,
+      ),
+    );
     final opened = await InviteService.shareOnWhatsApp(text);
     if (opened) return;
     await Clipboard.setData(ClipboardData(text: text));

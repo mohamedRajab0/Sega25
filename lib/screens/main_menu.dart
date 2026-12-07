@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
 
 import '../l10n/app_localizations.dart';
@@ -112,6 +113,21 @@ class _MainMenuScreenState extends State<MainMenuScreen>
       MaterialPageRoute(
         builder: (_) => const OnlineLobbyScreen(autoQuickMatch: true),
       ),
+    );
+  }
+
+  Future<void> _shareApp() async {
+    final l10n = AppLocalizations.of(context);
+    GrowthAnalytics.instance.log('share_app_tapped', data: {'source': 'menu'});
+    final text = l10n.shareAppMessage(
+      InviteService.appLink(ref: GrowthAnalytics.instance.installId),
+    );
+    final opened = await InviteService.shareOnWhatsApp(text);
+    if (opened) return;
+    await Clipboard.setData(ClipboardData(text: text));
+    if (!mounted) return;
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(content: Text(l10n.linkCopied)),
     );
   }
 
@@ -352,6 +368,11 @@ class _MainMenuScreenState extends State<MainMenuScreen>
                                 MaterialPageRoute(
                                     builder: (_) => const InstructionsScreen()),
                               ),
+                            ),
+                            _smallAction(
+                              l10n.shareApp,
+                              Icons.share_outlined,
+                              _shareApp,
                             ),
                           ],
                         ),

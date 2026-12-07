@@ -238,6 +238,9 @@ class AppLocalizations {
           'Let\'s play SEGA-25 👇\nOpen this link and you will be inside my room:\n{link}\n\nOr enter room code: {code}\nFree online play, no sign-up needed.',
       'link_copied': 'Invite link copied',
       'share_result': 'Share result',
+      'share_app': 'Share the game',
+      'share_app_message':
+          'Play SEGA-25 with me — the authentic game of Upper Egypt. Free and no sign-up:\n{link}',
       'share_result_message':
           'I just played SEGA-25 and finished {red}-{gold}! Can you beat me?\n{link}',
       'share_copied': 'Text copied',
@@ -474,6 +477,9 @@ class AppLocalizations {
           'تعالى العب معايا SEGA-25 👇\nافتح اللينك وهتلاقي نفسك جوه الغرفة:\n{link}\n\nأو اكتب كود الغرفة: {code}\nاللعب أونلاين مجاني ومش محتاج تسجيل.',
       'link_copied': 'تم نسخ لينك الدعوة',
       'share_result': 'شارك النتيجة',
+      'share_app': 'شارك اللعبة',
+      'share_app_message':
+          'تعالى العب معايا SEGA-25 — لعبة الصعيد الأصلية. مجانًا ومن غير تسجيل:\n{link}',
       'share_result_message':
           'لعبت SEGA-25 وخلصت {red}-{gold}! تقدر تتحداني من هنا:\n{link}',
       'share_copied': 'تم نسخ النص',
@@ -694,6 +700,9 @@ class AppLocalizations {
           .replaceAll('{link}', link);
   String get linkCopied => translate('link_copied');
   String get shareResult => translate('share_result');
+  String get shareApp => translate('share_app');
+  String shareAppMessage(String link) =>
+      translate('share_app_message').replaceAll('{link}', link);
   String shareResultMessage(int red, int gold, String link) =>
       translate('share_result_message')
           .replaceAll('{red}', '$red')

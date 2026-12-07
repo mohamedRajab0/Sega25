@@ -1,5 +1,6 @@
 import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
 
 import '../l10n/app_localizations.dart';
@@ -97,6 +98,21 @@ class _StartScreenState extends State<StartScreen> {
     Navigator.pushReplacement(
       context,
       MaterialPageRoute(builder: (_) => const MainMenuScreen()),
+    );
+  }
+
+  Future<void> _shareApp(BuildContext context) async {
+    final l10n = AppLocalizations.of(context);
+    GrowthAnalytics.instance.log('share_app_tapped', data: {'source': 'start'});
+    final text = l10n.shareAppMessage(
+      InviteService.appLink(ref: GrowthAnalytics.instance.installId),
+    );
+    final opened = await InviteService.shareOnWhatsApp(text);
+    if (opened) return;
+    await Clipboard.setData(ClipboardData(text: text));
+    if (!context.mounted) return;
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(content: Text(l10n.linkCopied)),
     );
   }
 
@@ -334,6 +350,15 @@ class _StartScreenState extends State<StartScreen> {
                           ),
                         ),
                       ],
+                      TextButton.icon(
+                        onPressed: () => _shareApp(context),
+                        icon: const Icon(Icons.share_outlined, size: 18),
+                        label: Text(l10n.shareApp),
+                        style: TextButton.styleFrom(
+                          foregroundColor: SegaTokens.goldLight,
+                          textStyle: const TextStyle(fontSize: 12.5),
+                        ),
+                      ),
                       const SizedBox(height: 10),
                       TextButton(
                         onPressed: () {

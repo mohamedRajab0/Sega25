@@ -3,6 +3,7 @@ import 'dart:math';
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'campaign_attribution.dart';
 import 'growth_analytics.dart';
 
 /// Anonymous install identity + retention measurement.
@@ -58,6 +59,9 @@ class RetentionTracker {
       _installId = installId;
       _firstDay = firstDay;
       GrowthAnalytics.instance.setInstallId(installId);
+
+      final acquisition = await CampaignAttribution.init();
+      GrowthAnalytics.instance.setAcquisition(acquisition);
 
       final day = daysBetween(firstDay, today);
       if (isNewInstall) {

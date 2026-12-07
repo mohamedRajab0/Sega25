@@ -1,7 +1,7 @@
 name: sega25_game
 description: SEGA-25 — 5x5 custodial-capture strategy game (Flutter). Local 2P, vs AI (4 levels), online via Firebase Firestore + Auth, with ELO leaderboards, friends & achievements.
 publish_to: "none"
-version: 1.2.3+6
+version: 1.2.4+7
 homepage: https://github.com/mohamedRajab0/Sega25
 repository: https://github.com/mohamedRajab0/Sega25
 issue_tracker: https://github.com/mohamedRajab0/Sega25/issues

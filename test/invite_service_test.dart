@@ -20,7 +20,17 @@ void main() {
     test('builds the deep link used in WhatsApp invitations', () {
       expect(
         InviteService.roomLink('byykmr'),
-        'https://sega25.web.app/?room=BYYKMR',
+        'https://sega25.web.app?room=BYYKMR'
+        '&utm_source=player_share&utm_medium=whatsapp'
+        '&utm_campaign=room_invite',
+      );
+    });
+
+    test('builds a tagged app share link with a referral id', () {
+      expect(
+        InviteService.appLink(campaign: 'result', ref: 'abc123'),
+        'https://sega25.web.app?utm_source=player_share'
+        '&utm_medium=whatsapp&utm_campaign=result&ref=abc123',
       );
     });
   });
