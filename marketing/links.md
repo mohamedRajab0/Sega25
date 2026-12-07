@@ -26,7 +26,7 @@
 ## لينكات التحميل
 
 - صفحة التحميل: `https://sega25.web.app/download`
-- APK مباشر: `https://github.com/mohamedRajab0/Sega25/releases/latest/download/Sega25-1.2.3.apk`
+- APK مباشر: `https://github.com/mohamedRajab0/Sega25/releases/latest/download/Sega25-1.2.4.apk`
 
 لما تعمل حملة لتحميل التطبيق، استخدم لينك صفحة التحميل مع UTM، مش لينك APK مباشر،
 عشان تقدر تقيس الزيارات.
