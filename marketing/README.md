@@ -4,6 +4,7 @@
 - [`content.md`](content.md) — سكربتات TikTok/Reels وبوستات فيسبوك وواتساب وتيليجرام.
 - [`links.md`](links.md) — لينكات UTM جاهزة لكل قناة وطريقة قراءة النتائج.
 - [`outreach.md`](outreach.md) — جروبات، مؤثرين، رسائل DM، وردود كومنتات.
+- [`assets/`](assets/) — صورة بروفايل وبانرات TikTok وFacebook جاهزة للرفع.
 
 ## قاعدة واحدة
 
