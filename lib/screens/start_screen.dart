@@ -179,15 +179,6 @@ class _StartScreenState extends State<StartScreen> {
         child: SafeArea(
           child: Stack(
             children: [
-              Positioned(
-                top: 8,
-                left: 8,
-                right: 8,
-                child: Row(
-                  mainAxisAlignment: MainAxisAlignment.end,
-                  children: const [LanguageSwitcher()],
-                ),
-              ),
               SingleChildScrollView(
                 padding: const EdgeInsets.fromLTRB(24, 56, 24, 28),
                 child: ConstrainedBox(
@@ -391,6 +382,16 @@ class _StartScreenState extends State<StartScreen> {
                       ),
                     ],
                   ),
+                ),
+              ),
+              // Keep the switcher above the scroll view so it stays tappable.
+              const Positioned(
+                top: 8,
+                left: 8,
+                right: 8,
+                child: Row(
+                  mainAxisAlignment: MainAxisAlignment.end,
+                  children: [LanguageSwitcher()],
                 ),
               ),
             ],
