@@ -323,7 +323,10 @@ class _StartScreenState extends State<StartScreen> {
                         label: Text(l10n.playAsGuest),
                         style: TextButton.styleFrom(
                           foregroundColor: SegaTokens.sand,
-                          textStyle: const TextStyle(fontSize: 13),
+                          textStyle: const TextStyle(
+                            fontFamily: 'Cairo',
+                            fontSize: 13,
+                          ),
                         ),
                       ),
                       if (kIsWeb && !PwaInstall.isStandalone) ...[
@@ -337,7 +340,10 @@ class _StartScreenState extends State<StartScreen> {
                           label: Text(l10n.installApp),
                           style: TextButton.styleFrom(
                             foregroundColor: SegaTokens.nileLight,
-                            textStyle: const TextStyle(fontSize: 12.5),
+                            textStyle: const TextStyle(
+                              fontFamily: 'Cairo',
+                              fontSize: 12.5,
+                            ),
                           ),
                         ),
                       ],
@@ -347,7 +353,10 @@ class _StartScreenState extends State<StartScreen> {
                         label: Text(l10n.shareApp),
                         style: TextButton.styleFrom(
                           foregroundColor: SegaTokens.goldLight,
-                          textStyle: const TextStyle(fontSize: 12.5),
+                          textStyle: const TextStyle(
+                            fontFamily: 'Cairo',
+                            fontSize: 12.5,
+                          ),
                         ),
                       ),
                       const SizedBox(height: 10),
