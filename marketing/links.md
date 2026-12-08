@@ -12,6 +12,7 @@
 | TikTok — البايو | `https://sega25.web.app/?utm_source=tiktok&utm_medium=bio&utm_campaign=launch` |
 | TikTok — فيديو 1 | `https://sega25.web.app/?utm_source=tiktok&utm_medium=video&utm_campaign=launch&utm_content=video1` |
 | TikTok — فيديو 2 | `https://sega25.web.app/?utm_source=tiktok&utm_medium=video&utm_campaign=launch&utm_content=video2` |
+| TikTok — فيديو 3 | `https://sega25.web.app/?utm_source=tiktok&utm_medium=video&utm_campaign=launch&utm_content=video3` |
 | Instagram — Reels | `https://sega25.web.app/?utm_source=instagram&utm_medium=reel&utm_campaign=launch` |
 | Facebook — صفحة | `https://sega25.web.app/?utm_source=facebook&utm_medium=page&utm_campaign=launch` |
 | Facebook — جروبات | `https://sega25.web.app/?utm_source=facebook&utm_medium=group&utm_campaign=launch` |
@@ -21,7 +22,8 @@
 | YouTube Shorts | `https://sega25.web.app/?utm_source=youtube&utm_medium=short&utm_campaign=launch` |
 | مؤثر — اسمه | `https://sega25.web.app/?utm_source=influencer&utm_medium=dm&utm_campaign=launch&ref=اسم_الحساب` |
 
-> غيّر `utm_content` لكل فيديو (video1, video2…) عشان تعرف أنهي فيديو جاب أكتر لعب.
+> غيّر `utm_content` لكل فيديو (video1, video2, video3) عشان تعرف أنهي فيديو جاب أكتر لعب.
+> على Instagram Reels وYouTube Shorts استخدم نفس اللينك وغيّر `utm_source` و`utm_content` فقط.
 
 ## لينكات التحميل
 
