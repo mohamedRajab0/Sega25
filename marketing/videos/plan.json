@@ -1,0 +1,31 @@
+{"videos":[
+ {"output":"marketing/videos/01-nostalgia.mp4","segments":[
+  {"src":"/tmp/opencode/game720c/page@5b43e02bf46c4e4374c10d5e3ae29675.webm","start":29.2,"end":32.6,"zoom":0.02,"cta":false,
+   "texts":[{"at":0.15,"until":3.4,"top":170,"lines":[["لو من الصعيد…","#F5EFE3"],["أكيد لعبت السيجة","#F0C75E"]]}]},
+  {"src":"/tmp/opencode/game720c/page@5b43e02bf46c4e4374c10d5e3ae29675.webm","start":70.0,"end":80.0,"speed":1.4,"zoom":0.0,"cta":false,
+   "texts":[{"at":0.2,"until":7.1,"top":1400,"lines":[["نفس اللعبة اللي كبرنا عليها","#F5EFE3"],["بقت أونلاين","#F0C75E"]]}]},
+  {"src":"/tmp/opencode/game720c/page@5b43e02bf46c4e4374c10d5e3ae29675.webm","start":86.0,"end":94.0,"speed":1.5,"zoom":0.02,"cta":false,
+   "texts":[{"at":0.2,"until":3.1,"top":1440,"lines":[["العب مع أي حد","#F5EFE3"]]},
+            {"at":3.2,"until":5.3,"top":1440,"lines":[["من أي مكان في العالم","#F0C75E"]]}]},
+  {"card":"marketing/videos/assets/end-1.png","duration":3.2}
+ ]},
+ {"output":"marketing/videos/02-beat-the-ai.mp4","segments":[
+  {"src":"/tmp/opencode/game720c/page@5b43e02bf46c4e4374c10d5e3ae29675.webm","start":42.8,"end":46.6,"zoom":0.03,"cta":false,
+   "texts":[{"at":0.15,"until":3.8,"top":170,"lines":[["مستوى صعب؟","#F0C75E"],["الكمبيوتر مش بيرحم","#F5EFE3"]]}]},
+  {"src":"/tmp/opencode/game720c/page@5b43e02bf46c4e4374c10d5e3ae29675.webm","start":54.0,"end":64.0,"speed":1.5,"zoom":0.0,"cta":false,
+   "texts":[{"at":0.2,"until":6.6,"top":1400,"lines":[["شوفه بيلعب إزاي","#F5EFE3"]]}]},
+  {"src":"/tmp/opencode/game720c/page@5b43e02bf46c4e4374c10d5e3ae29675.webm","start":96.0,"end":106.0,"speed":1.6,"zoom":0.02,"cta":false,
+   "texts":[{"at":0.2,"until":6.2,"top":1440,"lines":[["جرب تغلبه","#F0C75E"]]}]},
+  {"card":"marketing/videos/assets/end-2.png","duration":3.2}
+ ]},
+ {"output":"marketing/videos/03-play-with-friend.mp4","segments":[
+  {"src":"/tmp/opencode/final_room/page@32731d352b45698c1a9bc617d8a7c692.webm","start":26.8,"end":29.8,"zoom":0.02,"crop":[720,1280,0,0],"cta":false,
+   "texts":[{"at":0.15,"until":3.0,"top":170,"lines":[["عايز تلعب","#F5EFE3"],["مع صاحبك دلوقتي؟","#F0C75E"]]}]},
+  {"src":"/tmp/opencode/final_room/page@32731d352b45698c1a9bc617d8a7c692.webm","start":29.8,"end":33.4,"speed":1.1,"zoom":0.01,"crop":[720,1280,0,0],
+   "texts":[{"at":0.1,"until":3.2,"top":250,"lines":[["اختار «إنشاء لعبة»","#F5EFE3"]]}]},
+  {"src":"/tmp/opencode/final_room/page@32731d352b45698c1a9bc617d8a7c692.webm","start":34.2,"end":41.0,"speed":1.1,"zoom":0.02,"crop":[720,1280,0,0],
+   "texts":[{"at":0.2,"until":6.1,"top":1000,"lines":[["اعمل غرفة…","#F5EFE3"],["وابعت الكود","#F0C75E"]]},
+            {"at":3.0,"until":6.1,"top":1450,"lines":[["الماتش هيبدأ أول ما ينضم","#F5EFE3"]]}]},
+  {"card":"marketing/videos/assets/end-3.png","duration":3.2}
+ ]}
+]}
